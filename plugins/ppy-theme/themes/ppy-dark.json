@@ -1,0 +1,41 @@
+{
+  "name": "ppy Dark",
+  "base": "winc-dark",
+  "dark": true,
+  "colors": {
+    "frame": "#2C2C3B",
+    "card": "#20202A",
+    "popup": "#343445",
+    "border": "#4E4C63",
+    "text": "#D0D0D9",
+    "textMuted": "#6D6A80",
+    "textDim": "#646078",
+    "accent": "#713A91",
+    "accentFill": "#6B388F",
+    "selection": "#40375E",
+    "tintedTab": "#3D3952",
+    "error": "#DD3962",
+    "warning": "#E5BC66",
+    "gutter": {
+      "background": "#22222E",
+      "lineNumber": "#495162",
+      "activeLineNumber": "#DEDEDE"
+    },
+    "git": {
+      "added": "#98C379",
+      "modified": "#B279F2",
+      "deleted": "#DD3962"
+    },
+    "syntax": {
+      "comment": "#5C6370",
+      "keyword": "#FB7385",
+      "string": "#E5BC66",
+      "number": "#CE95B8",
+      "function": "#98C379",
+      "type": "#61AFEF",
+      "constant": "#D3DDE4",
+      "property": "#ABB2BF",
+      "decorator": "#ED94FF"
+    }
+  }
+}

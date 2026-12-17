@@ -1,0 +1,17 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "license": "MIT",
+  "id": "community.ppy-theme",
+  "name": "%plugin.name%",
+  "version": "0.0.6",
+  "winc": ">=0.2.713",
+  "description": "%plugin.description%",
+  "contributes": {
+    "themes": [
+      "themes/ppy-dark.json",
+      "themes/ppy-light.json"
+    ]
+  }
+}

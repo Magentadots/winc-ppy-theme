@@ -1,0 +1,4 @@
+{
+  "plugin.name": "ppy 主题",
+  "plugin.description": "移植自 Dean Herbert 的 JetBrains ppy-theme，包含 ppy Dark 与 ppy Light 双色主题。"
+}
